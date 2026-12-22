@@ -1,0 +1,18 @@
+Data Quality Summary 
+Project: Capstone project I - Mututal Fund Analytics
+
+Validation Performed:
+1. Compared scheme codes in fund_master with nav_history.
+2. Identified missing AMFI scheme codes.
+3. Checked for extra scheme codes in NAV history.
+4. Checked for duplicate scheme codes in fund_master.
+
+Results:
+Total Fund Master Schemes: 40
+Total NAV schemes: 40
+Missing AMFI codes: 0
+Extra AMFI codes: 0
+Duplicate scheme codes in fund_master: 0
+
+The AMFI scheme code validation was performes to check consistency between the fund master and NAV history datasets.
+Missing or extra scheme codes require further investigation to ensure data completeness and accuracy.
